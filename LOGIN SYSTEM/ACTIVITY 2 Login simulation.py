@@ -1,0 +1,14 @@
+UserName = "Banele4051"
+PassWord = "4051"
+for i in range(3):
+
+    username = input("Type your username: ")
+    password = input("Type your password: ")
+
+    if username == UserName and password == PassWord:
+        print("Logging In")
+        break
+    else:
+        print("wrong username or password")  
+else:
+    print("Too many wrong attempts, blocked")
